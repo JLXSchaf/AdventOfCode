@@ -1,0 +1,1 @@
+file = open("2026/day1/day2input.txt", "r")

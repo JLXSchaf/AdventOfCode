@@ -22,4 +22,3 @@ for i in range(3):
 
 print(part1)
 print(part2)
-print("sd")
